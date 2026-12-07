@@ -3,20 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sample</title>
+    <title>Document</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div id="card">
-       
+    <div id="navbar">
+        <a href="/">Home</a>
+        <a href="leetcode-stats.html">LeetCode Stats</a>
+        <a href="codeforces-stats.html">Codeforces Stats</a>
+        <a href="ask-gemini.html">Ask Gemini</a>
+        <a href="quip-posts.html">Quip Posts</a>
+    </div>
+    <div id="card" >
         <img src="images/jane.png" alt="userimage" id="user-image" >
-        <h5 id="user-name">Jane</h5>
+        <h4 id="user-name">Jane</h4>
         <p id="user-gender">Female</p>
         <button onclick="toggleUser()">Toggle User</button>
+        <br>
+        <br>
         <button onclick="randomUser()">Random user</button>
+        
     </div>
-
-
     <script src="index.js"></script>
 </body>
 </html>

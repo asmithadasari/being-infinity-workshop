@@ -1,5 +1,5 @@
 body{
-    background-color:rgba(157, 239, 255, 0.607);
+    background-color:rgb(255, 240, 251);
 }
 #card{
     border:1px solid black;
@@ -18,8 +18,18 @@ body{
 }
 #card button{
     border-radius:20px;
-    padding:4px;
+    padding:5px;
     width:75%;
     margin-bottom:10px;
-    
+}
+
+#navbar{
+    text-align:center;
+    border-style: solid;
+    background-color:rgb(234, 136, 136);
+    padding: 10px;
+}
+#navbar a{
+    text-decoration:none;
+    padding:10px;
 }
